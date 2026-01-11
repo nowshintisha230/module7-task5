@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         img{
+            height:500px;
+            width:780px;
+         }
+.container{
+    display: grid;
+   grid-template-columns: repeat(2,1fr);
+  
+}
+
+.img2{
+    grid-column: 2;
+    grid-row:2;
+}
+.con2{
+    grid-column: 1;
+    grid-row: 2;
+}
+.con1 , .con2{
+    padding: 20px;
+}
+
+@media screen
+     and (max-width:576px){
+    .container{
+     display: grid;
+   grid-template-columns: repeat(1,1fr);
+  
+}
+  .img2,
+  .con2{
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  img{
+    width:100%;
+    height:auto;
+  }
+}
+
+    </style>
+</head>
+<body>
+ <section class="container">
+   <div class="img1">
+        <img src="/download.webp" alt="paris">
+        </div>
+        <div class="con1">
+        <h1>Eiffel Tower</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos, iure fuga natus harum nostrum dolor a repellat accusamus nisi odit obcaecati sequi ratione, excepturi consequatur ducimus eius illum, nemo impedit hic architecto cupiditate. Velit vero reprehenderit cupiditate ipsum inventore reiciendis quam incidunt fugiat maxime, eius saepe dolorem? Porro, nisi! Culpa alias aliquam sapiente autem deleniti quidem eveniet. Cumque deleniti dicta at laboriosam aliquid. Expedita culpa quas dolorum alias veniam illum accusantium iste obcaecati explicabo earum, dolores laboriosam ullam molestias laborum nam molestiae, delectus sit minima quam dolorem tempora ipsa perspiciatis eveniet ut! Asperiores quam, maxime quidem iusto corporis laudantium dicta.</p>
+        </div>
+   
+
+   <div class="img2">
+        <img src="/OIP.jpg" alt="new zea land">
+        </div>
+    <div class="con2">
+        <h1>Marine Drive</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non voluptatum aut id vero veniam quaerat animi et in aliquid veritatis saepe neque autem nobis accusantium laudantium ab, tenetur minima doloribus excepturi unde temporibus facilis incidunt blanditiis repellendus. Velit voluptatum voluptatibus id nisi dignissimos enim voluptas quod laboriosam optio reprehenderit, quasi fuga eveniet officia  tempora repellendus! Recusandae similique culpa perferendis doloremque, earum quia natus in! Facilis suscipit molestias, cumque ipsum quasi quos quisquam laborum, magni perspiciatis quibusdam quam sunt hic accusamus. Rerum exercitationem quibusdam placeat cupiditate voluptatem alias quae libero explicabo aspernatur reprehenderit, vel deserunt repudiandae! Voluptatem itaque architecto blanditiis hic eum magni deserunt iste adipisci esse iure, distinctio magnam inventore neque. Architecto, non ratione. Obcaecati laborum eaque autem, exercitationem sit hic veritatis, quia similique dolores alias minus praesentium adipisci modi consequuntur, sapiente fuga harum quidem voluptatibus repellendus nulla iste dolorum doloribus repudiandae facilis. Commodi, exercitationem ullam! Quis necessitatibus laborum eaque corrupti commodi, rem, provident quibusdam ducimus, nam tenetur dolorum porro vel dicta repudiandae nesciunt! Sapiente dignissimos dolorum adipisci et nisi quisquam iste possimus, voluptatum molestias inventore debitis, dicta blanditiis, esse rerum magnam saepe architecto voluptate earum! Optio autem quibusdam libero! Porro deleniti veniam quae, nobis itaque, dolor molestiae, nulla optio iure explicabo dolorem aliquam ratione corrupti.
+        </p>
+    </div>
+   
+    </section>
+</body>
+</html>
